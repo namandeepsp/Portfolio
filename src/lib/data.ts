@@ -73,6 +73,27 @@ export const workExperiences: WorkExperience[] = [
 
 export const projects: Project[] = [
   {
+    id: "proj0",
+    name: "DevSnippets",
+    description:
+      "Community-driven code snippet platform for creating, organizing, and sharing reusable snippets across languages with social engagement and profile-based publishing.",
+    imageUrl: "/images/DevSnippets.png",
+    tags: [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Express",
+      "Firebase"
+    ],
+    liveLink: "https://dev-snippets-chi.vercel.app/snippets",
+    features: [
+      "Snippet feed with language and recency sorting",
+      "Create/edit flows with syntax-highlighted code blocks",
+      "Public and private snippet visibility controls",
+      "Engagement metrics with views and favorites tracking",
+    ],
+  },
+  {
     id: "proj1",
     name: "TypeScript Microservices SDK",
     description:
