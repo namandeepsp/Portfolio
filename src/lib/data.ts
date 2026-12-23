@@ -234,6 +234,13 @@ export const certificates: Certificate[] = [
     date: "Jan 2026",
     imageUrl: "/images/NodeJSMicroservices.jpg",
   },
+  {
+    id: "cert4",
+    name: "GH-900: Github Certification",
+    issuingOrganization: "Microsoft",
+    date: "Dec 2026",
+    imageUrl: "/images/GH-900_Github_Certification.png",
+  },
 ];
 
 export const socialLinks = [
