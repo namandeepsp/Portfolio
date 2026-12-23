@@ -23,12 +23,13 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <Card className="flex flex-col overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl h-full">
       {project.imageUrl && (
-        <div className="relative aspect-video w-full">
+        <div className="relative aspect-video w-full overflow-hidden bg-muted/40">
           <Image
             src={project.imageUrl}
             alt={project.name}
             fill
-            style={{ objectFit: "fill" }}
+            className="object-cover object-center"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             data-ai-hint="project technology"
           />
         </div>
@@ -140,11 +141,10 @@ export function ProjectsSection() {
               variant={selectedTags.includes(tag) ? "default" : "outline"}
               size="sm"
               onClick={() => toggleTag(tag)}
-              className={`transition-all ${
-                selectedTags.includes(tag)
-                  ? "bg-primary text-primary-foreground"
-                  : ""
-              }`}
+              className={`transition-all ${selectedTags.includes(tag)
+                ? "bg-primary text-primary-foreground"
+                : ""
+                }`}
             >
               {tag}
             </Button>
